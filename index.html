@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Interactive Profile Card</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-container">
+    <h1>Responsive Interactive Profile Card</h1>
+
+    <div class="controls">
+      <input type="text" id="nameInput" placeholder="Enter new name" />
+      <input type="text" id="titleInput" placeholder="Enter new title" />
+      <button id="updateProfileBtn">Update Profile</button>
+      <button id="randomHobbyBtn">Show Random Hobby</button>
+      <button id="viewCountBtn">Add Profile View</button>
+    </div>
+
+    <div class="profile-card">
+      <div class="image-section">
+        <img
+          src="https://via.placeholder.com/200"
+          alt="Profile picture"
+          class="profile-image"
+        />
+      </div>
+
+      <div class="info-section">
+        <h2 id="profileName">Sai Krishna</h2>
+        <h4 id="profileTitle">Student</h4>
+        <p class="bio">
+          I am interested in web and mobile application development. I enjoy
+          learning new technologies, building responsive websites, and improving
+          my front-end development skills.
+        </p>
+
+        <div class="extra-info">
+          <p><strong>Hobby:</strong> <span id="hobbyText">Click the button to see a hobby</span></p>
+          <p><strong>Profile Views:</strong> <span id="viewCount">0</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="notes">
+      <h3>Design Notes</h3>
+      <p>
+        This card uses responsive design with media queries to change from a
+        horizontal layout on large screens to a vertical layout on small screens.
+      </p>
+      <p>
+        Responsive design adjusts the same layout for different screen sizes,
+        while progressive enhancement starts with a basic version and adds more
+        advanced features when the device or browser supports them.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
